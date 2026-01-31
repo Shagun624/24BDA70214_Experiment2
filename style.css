@@ -1,0 +1,85 @@
+:root {
+  --bg: #111;
+  --text: #ffffff;
+  --card: #222;
+  --nav: #1b263b;
+  --canvas-bg: #1a1a1a;
+}
+
+.light {
+  --bg: #f4f4f4;
+  --text: #000;
+  --card: #ffffff;
+  --nav: #cfd8dc;
+  --canvas-bg: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+nav {
+  background: var(--nav);
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  margin-right: 15px;
+  cursor: pointer;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.content {
+  padding: 40px;
+}
+
+.hidden {
+  display: none;
+}
+
+textarea {
+  width: 80%;
+  height: 120px;
+  font-size: 16px;
+  padding: 10px;
+  background: var(--card);
+  color: var(--text);
+  border: none;
+}
+
+#counter {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 220px);
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+canvas {
+  border: 2px solid #6ec1ff;
+  background: var(--canvas-bg);
+  cursor: crosshair; /* + SIGN CURSOR */
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

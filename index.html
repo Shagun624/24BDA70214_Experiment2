@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>Experiment 2</h2>
+  <div class="links">
+    <a onclick="showSection('exp21')">Experiment 2.1</a>
+    <a onclick="showSection('exp22')">Experiment 2.2</a>
+    <a onclick="showSection('exp23')">Experiment 2.3</a>
+    <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+  </div>
+</nav>
+
+<!-- EXP 2.1 -->
+<section id="exp21" class="content">
+  <h2>Character Counter</h2>
+  <textarea id="textInput" placeholder="Type here..."></textarea>
+  <p id="counter">0 / 150 Characters</p>
+</section>
+
+<!-- EXP 2.2 -->
+<section id="exp22" class="content hidden">
+  <h2>Product Filter</h2>
+
+  <select id="categoryFilter">
+    <option value="all">All Products</option>
+    <option value="electronics">Electronics</option>
+    <option value="clothing">Clothing</option>
+  </select>
+
+  <div class="products">
+    <div class="card electronics">Wireless Headphones<br>$129.99</div>
+    <div class="card clothing">Cotton T-Shirt<br>$24.99</div>
+    <div class="card electronics">Bluetooth Speaker<br>$89.99</div>
+    <div class="card clothing">Denim Jeans<br>$59.99</div>
+  </div>
+</section>
+
+<!-- EXP 2.3 -->
+<section id="exp23" class="content hidden">
+  <h2>Scribble Pad</h2>
+  <canvas id="canvas" width="450" height="250"></canvas><br><br>
+  <button onclick="clearCanvas()">Clear</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
